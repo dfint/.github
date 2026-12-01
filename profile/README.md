@@ -24,6 +24,7 @@ You can contribute to the localization here:
 
 [![Static Badge](https://img.shields.io/badge/discussions-8A2BE2?style=for-the-badge&logo=github)](https://github.com/dfint/.github/discussions)
 
+* [**Frequently Asked Questions**](https://github.com/dfint/installer/issues/58) - common issues, questions
 * [**Project status**](https://github.com/orgs/dfint/discussions?discussions_q=label%3Aproject-status) - posts about the current state of development and plans
 * [**Language communities**](https://github.com/orgs/dfint/discussions/10) - translation coordination and help to apply translation in your language
 * [**Project's Wiki / documentation**](https://github.com/dfint/.github/wiki) - to be written
